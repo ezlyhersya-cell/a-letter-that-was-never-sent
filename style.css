@@ -1,0 +1,321 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #eaf5ff, #c9e3f8);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #425d78;
+}
+
+.container {
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+}
+
+.envelope-section {
+    max-width: 600px;
+    margin: auto;
+}
+
+.small-text {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #789bbd;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 50px;
+    color: #496b8d;
+}
+
+.envelope {
+    width: 280px;
+    height: 180px;
+    background: #8eb9dc;
+    margin: auto;
+    position: relative;
+    border-radius: 5px;
+    box-shadow: 0 12px 25px rgba(60, 100, 140, 0.2);
+}
+
+.flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 140px solid transparent;
+    border-right: 140px solid transparent;
+    border-top: 100px solid #b6d5ed;
+    z-index: 2;
+}
+
+.letter {
+    position: absolute;
+    background: #fffdf8;
+    width: 240px;
+    height: 150px;
+    left: 20px;
+    top: 15px;
+    padding: 20px;
+    text-align: left;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.heart {
+    position: absolute;
+    top: 65px;
+    left: 125px;
+    color: white;
+    font-size: 35px;
+    z-index: 3;
+}
+
+.description {
+    margin-top: 35px;
+    font-size: 15px;
+    color: #6686a5;
+    font-style: italic;
+}
+
+button {
+    margin-top: 25px;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #739fc5;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #527fa7;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 25px;
+    }
+}
+
+
+/* HALAMAN SURAT */
+.hidden {
+    display: none;
+}
+
+.full-letter {
+    max-width: 750px;
+    margin: 30px auto;
+    animation: fadeIn 1s ease;
+}
+
+.letter-date {
+    color: #789bbd;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.paper {
+    background: #fffefa;
+    padding: 50px 55px;
+    border-radius: 8px;
+    box-shadow: 0 10px 35px rgba(65, 105, 145, 0.15);
+    text-align: left;
+    line-height: 2;
+    color: #536b83;
+}
+
+.paper h2 {
+    color: #52799d;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.paper p {
+    font-size: 15px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.letter-ending {
+    margin-top: 35px;
+    color: #6489ac;
+    font-style: italic;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .paper {
+        padding: 30px 22px;
+    }
+
+    .paper p {
+        font-size: 14px;
+    }
+}
+
+
+/* DEKORASI BINTANG */
+body::before {
+    content: "✧       ✦       ✧";
+    position: fixed;
+    top: 12%;
+    left: 5%;
+    color: #91b9d9;
+    font-size: 25px;
+    letter-spacing: 12px;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+body::after {
+    content: "✦       ✧       ✦";
+    position: fixed;
+    bottom: 12%;
+    right: 5%;
+    color: #91b9d9;
+    font-size: 25px;
+    letter-spacing: 12px;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+
+/* HIASAN BUNGA PADA SURAT */
+.paper {
+    position: relative;
+}
+
+.paper::before {
+    content: "❀";
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    font-size: 35px;
+    color: #b5d5ed;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.paper::after {
+    content: "✿";
+    position: absolute;
+    bottom: 12px;
+    left: 20px;
+    font-size: 30px;
+    color: #b5d5ed;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+
+/* TOMBOL KEMBALI */
+.back-button {
+    margin-top: 25px;
+    padding: 13px 30px;
+    background: #a9cce8;
+    color: #405f7d;
+    border: 1px solid #d2e5f5;
+    border-radius: 30px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    background: #82afd4;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(80, 125, 165, 0.2);
+}
+
+
+/* SPOTIFY MUSIC PLAYER */
+.spotify-section {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #dceaf5;
+}
+
+.music-title {
+    text-align: center !important;
+    color: #7399ba;
+    font-style: italic;
+    font-size: 15px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.spotify-section iframe {
+    border: none;
+    box-shadow: 0 5px 15px rgba(80, 125, 165, 0.12);
+}
+
+/* HALAMAN PENUTUP */
+.final-message {
+    margin-top: 35px;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 1px solid #dceaf5;
+    color: #6686a5;
+    animation: fadeIn 1.2s ease;
+}
+
+.final-message h2 {
+    font-size: 20px;
+    font-weight: normal;
+    font-style: italic;
+    color: #8aabc8;
+    margin-bottom: 12px;
+}
+
+.final-message h3 {
+    font-size: 25px;
+    font-weight: normal;
+    color: #52799d;
+    margin-bottom: 18px;
+}
+
+.final-message p {
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.final-signature {
+    margin-top: 25px;
+    font-size: 13px;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: #789bbd;
+}
